@@ -1,0 +1,352 @@
+NovaTech Solutions Pvt. Ltd.
+
+FINANCE POLICY & EMPLOYEE EXPENSE MANAGEMENT MANUAL
+
+Version: 2.0
+
+Effective Date: 1 January 2025
+
+Document Owner: Finance & Accounts Department
+
+Classification: Internal Use Only
+
+---
+
+# 1. Purpose and Scope
+
+The Finance Policy of NovaTech Solutions Pvt. Ltd. establishes the financial procedures governing employee reimbursements, official business expenditures, procurement approvals, travel expenses, corporate payments, and general financial accountability. The objective of this document is to ensure that company resources are utilized responsibly while enabling employees to perform their duties efficiently without unnecessary administrative delays.
+
+Every employee who incurs expenses on behalf of the organization is responsible for understanding the reimbursement rules described within this document before making financial commitments. Failure to comply with these procedures may result in delayed reimbursements, partial reimbursement, or rejection of claims. The Finance & Accounts Department reserves the right to request additional supporting documentation whenever necessary to verify business expenses.
+
+This document applies to all permanent, probationary, contractual, and internship employees unless a separate contractual agreement explicitly specifies different reimbursement conditions. Vendor payments, procurement contracts, and customer billing follow additional financial controls not described within this document.
+
+Financial policies are reviewed annually to ensure compliance with statutory regulations, taxation requirements, internal audit recommendations, and evolving business needs. Updated versions automatically replace previous editions from their effective date.
+
+---
+
+# 2. Business Travel Reimbursement Policy
+
+Employees required to travel for official business purposes are eligible to claim reimbursement for reasonable and approved business expenses incurred while performing authorized company work. Business travel includes client meetings, implementation projects, training programs, conferences, recruitment activities, and other assignments formally approved by the reporting manager.
+
+Employees should always consider cost-effective travel options without compromising safety, operational efficiency, or customer commitments. Personal sightseeing, family travel, entertainment expenses, and optional upgrades are not reimbursable unless specifically authorized in writing before travel.
+
+Whenever practical, travel should be planned at least seven days in advance so that economical transportation and accommodation options may be selected. Last-minute travel bookings may require additional approval if significantly higher costs are expected.
+
+### Standard Domestic Travel Limits
+
+| Expense Category       | Maximum Reimbursable Amount | Approval Authority   |
+| ---------------------- | --------------------------: | -------------------- |
+| Hotel Accommodation    |            ₹6,000 per night | Reporting Manager    |
+| Meals                  |              ₹2,500 per day | Reporting Manager    |
+| Taxi / Local Transport |              ₹3,000 per day | Self (within policy) |
+| Airport Transfer       |                 Actual Cost | Reporting Manager    |
+| Intercity Rail Travel  |         AC First Class Fare | Reporting Manager    |
+| Domestic Airfare       |               Economy Class | Reporting Manager    |
+
+Employees exceeding these limits should obtain written approval before incurring the expense. Exceptional business circumstances may justify higher expenditures, but reimbursement cannot be guaranteed without supporting approval documentation.
+
+### International Business Travel
+
+International assignments require approval from the Department Head and Finance Department before bookings are finalized. Employees are expected to choose economy class airfare unless executive approval permits alternative arrangements due to medical requirements, exceptionally long travel durations, or customer contractual obligations.
+
+The current international reimbursement ceiling for business travel is **₹1,20,000 per approved trip**, excluding visa fees and mandatory travel insurance where applicable.
+
+---
+
+# 3. Expense Claim Submission Procedure
+
+Employees are responsible for submitting reimbursement requests through the Corporate Expense Management Portal within **15 calendar days** after completing official travel or incurring approved business expenses. Claims submitted beyond **60 calendar days** may be rejected unless exceptional circumstances are documented and approved by the Finance Manager.
+
+Every reimbursement request should include adequate supporting evidence demonstrating that the expenditure was incurred exclusively for legitimate business purposes.
+
+### Required Supporting Documents
+
+✓ Original GST invoice or receipt
+
+✓ Hotel invoice (where applicable)
+
+✓ Boarding pass or travel ticket
+
+✓ Payment confirmation
+
+✓ Manager approval (if required)
+
+✓ Business purpose description
+
+Electronic copies are acceptable provided the uploaded documents remain clearly readable and contain all mandatory information required for financial verification.
+
+---
+
+### Standard Expense Claim Workflow
+
+1. Employee submits the reimbursement request through the Corporate Expense Management Portal.
+
+2. The Reporting Manager verifies that the expenses are business-related and consistent with organizational policy.
+
+3. The Finance Department validates invoices, taxation requirements, policy limits, duplicate claims, and supporting documentation.
+
+4. If additional clarification is required, the claim is returned to the employee for correction.
+
+5. Approved claims are scheduled for payment during the next payroll processing cycle or designated reimbursement cycle.
+
+Employees are encouraged to retain original receipts until reimbursement has been successfully processed, as Finance may request physical verification during internal audits or statutory compliance reviews.
+
+---
+
+### Practical Example
+
+Suppose an employee travels from Kolkata to Bengaluru for a three-day customer implementation project.
+
+The employee incurs the following expenses:
+
+| Expense |        Amount |
+| ------- | ------------: |
+| Hotel   |  ₹5,400/night |
+| Meals   |    ₹2,100/day |
+| Taxi    |    ₹1,800/day |
+| Flight  | Economy Class |
+
+Since all expenses fall within the approved reimbursement limits and appropriate receipts have been submitted, the claim is expected to be fully reimbursed following standard Finance verification procedures.
+
+---
+
+### Important Notes
+
+• Expenses incurred for personal shopping, entertainment, alcoholic beverages, traffic fines, or recreational activities are not reimbursable.
+
+• Shared accommodation should be selected whenever practical during company-organized group travel.
+
+• Employees should immediately report any lost receipts to the Finance Department before submitting reimbursement requests.
+
+• Deliberate submission of false, duplicated, or manipulated reimbursement claims constitutes financial misconduct and may result in disciplinary action under the Conduct Policy.
+
+---
+
+**Related Documents**
+
+• Company Policy v2.1
+
+• Conduct Policy v2.0
+
+• Remote Work Agreement v2.1
+---
+
+# 4. Internet, Communication, and Home Office Reimbursements
+
+NovaTech Solutions recognizes that modern work frequently extends beyond traditional office environments. Employees working under approved hybrid or remote work arrangements may incur additional expenses related to internet connectivity, communication services, and maintaining a productive workspace. To support these business requirements, the organization provides limited reimbursement for eligible expenses, subject to the conditions described below.
+
+Employees working under standard hybrid arrangements are eligible for an **Internet Reimbursement of up to ₹1,500 per month**, provided that internet connectivity is essential for performing assigned responsibilities. Claims should be supported by a monthly invoice or billing statement issued by the internet service provider. Employees should ensure that reimbursement claims correspond only to the billing period during which official work was performed.
+
+It should be noted that employees covered under a separately approved **Remote Work Agreement** may be eligible for different reimbursement limits and additional equipment support. In cases where multiple policies appear applicable, the terms described within the Remote Work Agreement shall take precedence over this general Finance Policy.
+
+### Monthly Communication Reimbursement
+
+| Expense Category                       |              Monthly Limit | Supporting Document |
+| -------------------------------------- | -------------------------: | ------------------- |
+| Internet Connection                    |                     ₹1,500 | ISP Invoice         |
+| Mobile Business Calls                  |                       ₹800 | Mobile Bill         |
+| Business Video Conference Subscription | Actual Cost (Pre-approved) | Invoice & Approval  |
+| Courier Charges (Official Documents)   |                Actual Cost | Receipt             |
+
+Employees should not assume that personal entertainment subscriptions, streaming services, or unrelated internet upgrades qualify for reimbursement unless explicitly approved for business requirements.
+
+---
+
+# 5. Office Equipment and Procurement
+
+Departments occasionally require employees to purchase office supplies or equipment necessary for approved business activities. Wherever possible, purchases should be made through the company's centralized procurement process rather than individual reimbursement claims. This enables better vendor management, warranty tracking, and inventory control.
+
+Employees should obtain written approval before purchasing office equipment using personal funds. Unauthorized purchases may not qualify for reimbursement, even when the purchased item ultimately benefits the organization. Requests involving laptops, monitors, ergonomic furniture, networking equipment, or specialized technical hardware should always be coordinated with both the Information Technology Department and Procurement Team.
+
+### Procurement Approval Matrix
+
+|      Purchase Value | Approval Required       |
+| ------------------: | ----------------------- |
+|       Up to ₹10,000 | Reporting Manager       |
+|   ₹10,001 – ₹50,000 | Department Head         |
+| ₹50,001 – ₹2,00,000 | Finance Manager         |
+|     Above ₹2,00,000 | Chief Financial Officer |
+
+The procurement approval hierarchy ensures that organizational spending remains transparent, appropriately authorized, and aligned with departmental budgets. Emergency purchases made without prior approval should be explained in detail during reimbursement submission and may require additional review by Finance.
+
+---
+
+### Commonly Reimbursable Office Items
+
+| Item                          | Maximum Claim Limit |
+| ----------------------------- | ------------------: |
+| Computer Mouse                |              ₹2,000 |
+| Keyboard                      |              ₹4,000 |
+| External Webcam               |              ₹5,000 |
+| Office Chair                  |             ₹15,000 |
+| External Monitor              |             ₹20,000 |
+| Printer (Department Use Only) |             ₹25,000 |
+
+The above limits represent maximum reimbursement values rather than recommended purchase prices. Employees are encouraged to select reasonably priced products that satisfy business requirements without unnecessary expenditure.
+
+---
+
+# 6. Professional Development and Training Expenses
+
+NovaTech strongly encourages employees to invest in continuous learning and professional development. Subject to prior approval, employees may request reimbursement for technical certifications, professional examinations, workshops, industry conferences, online learning platforms, and instructor-led training programs that directly contribute to organizational objectives or role-specific competency development.
+
+Training reimbursement requests should ordinarily be approved before registration is completed. Employees should discuss proposed learning opportunities with their reporting manager to ensure alignment with departmental priorities and available learning budgets.
+
+### Training Reimbursement Guidelines
+
+| Category                         | Maximum Annual Reimbursement |
+| -------------------------------- | ---------------------------: |
+| Technical Certification          |                      ₹40,000 |
+| Online Professional Courses      |                      ₹20,000 |
+| Industry Conference Registration |                      ₹60,000 |
+| Professional Membership Fees     |                      ₹15,000 |
+
+Employees who voluntarily resign within six months after completing company-sponsored training valued above ₹50,000 may be required to reimburse part of the training cost in accordance with applicable employment agreements.
+
+---
+
+### Frequently Asked Questions
+
+**Q. Can I claim reimbursement without an original receipt?**
+
+Normally, no. Employees should retain original invoices or equivalent electronic receipts whenever possible. Lost receipts should be reported immediately to Finance with an explanation, although reimbursement cannot be guaranteed.
+
+---
+
+**Q. Are tips or gratuities reimbursable?**
+
+Reasonable gratuities associated with official business meals may be considered where customary and supported by documentation. Excessive or discretionary tips remain the employee's personal responsibility.
+
+---
+
+**Q. Can family members' travel expenses be claimed?**
+
+No. The Finance Policy covers only approved business-related expenses incurred by employees while performing official organizational duties unless exceptional written approval has been granted in advance.
+
+---
+
+**Q. How long does reimbursement usually take?**
+
+Approved claims are normally processed within the next scheduled payroll cycle. Complex claims requiring additional verification, taxation review, or audit validation may require additional processing time.
+
+---
+
+### Finance Department Advisory
+
+Employees should carefully review this policy before making significant business purchases or travel commitments. When uncertainty exists regarding reimbursement eligibility, employees are strongly encouraged to seek written clarification from the Finance & Accounts Department before incurring the expense. Obtaining advance clarification helps prevent misunderstandings, reduces reimbursement delays, and ensures consistent application of financial policies across the organization.
+---
+
+# 7. Corporate Payment Cards, Cash Advances, and Payment Processing
+
+NovaTech Solutions issues corporate payment cards only to employees whose job responsibilities require frequent business expenditure. Corporate cards remain the property of the company and should be used exclusively for approved business transactions. Employees receiving a corporate card are personally responsible for protecting the card against misuse, unauthorized transactions, and accidental disclosure of card information.
+
+Corporate payment cards may be used for approved travel bookings, accommodation, customer meetings, conference registrations, software subscriptions, and other business expenses specifically authorized by management. Under no circumstances should corporate cards be used for personal purchases, cash withdrawals (unless expressly authorized), entertainment unrelated to business activities, or transactions prohibited by company policy.
+
+Employees must submit supporting receipts and transaction explanations for every corporate card expense within **seven calendar days** of the transaction whenever practical. Failure to reconcile expenses within the prescribed timeline may result in temporary suspension of card privileges until outstanding documentation has been submitted and verified.
+
+Where business travel requires employees to incur significant expenses before reimbursement can reasonably be processed, the Finance Department may approve a temporary travel advance. Travel advances should be requested at least **five working days** before departure and must include an estimated expense breakdown approved by the reporting manager.
+
+Employees receiving travel advances remain responsible for submitting a complete expense statement within **ten working days** after returning from travel. Any unused advance should be returned to the Finance Department immediately after expense reconciliation has been completed. Deliberate failure to account for advances or misuse of company funds constitutes financial misconduct and may lead to disciplinary action under the Conduct Policy.
+
+---
+
+# 8. Financial Compliance, Internal Controls, and Audit
+
+NovaTech Solutions maintains a strong system of internal financial controls to safeguard organizational assets, ensure regulatory compliance, and maintain confidence among customers, investors, auditors, and business partners. Every employee handling financial information, approving expenditures, or participating in procurement activities shares responsibility for maintaining the integrity of these controls.
+
+Financial transactions should always be supported by complete and accurate documentation. Employees must never alter invoices, manipulate expense claims, create duplicate reimbursement requests, or intentionally misrepresent financial information. Such actions undermine organizational trust and may expose both the company and the individual to legal consequences.
+
+The Finance Department performs routine verification of reimbursement claims, procurement documentation, taxation records, and vendor payments. In addition to these routine reviews, periodic internal audits are conducted to evaluate compliance with company policies and identify opportunities for process improvement. Employees are expected to cooperate fully during audit activities by providing requested documents and responding honestly to audit inquiries.
+
+External statutory audits may also require employees to produce supporting records for selected transactions. Where requested, employees should provide documentation promptly to avoid unnecessary delays in audit completion. Questions regarding audit procedures should be directed to the Finance Manager rather than addressed through informal communication channels.
+
+The organization encourages employees to report suspected financial irregularities, procurement fraud, duplicate reimbursements, invoice manipulation, or other financial concerns through established reporting mechanisms. Reports made honestly and in good faith will be investigated confidentially in accordance with applicable organizational policies.
+
+---
+
+### Examples of Financial Misconduct
+
+| Activity                                        | Policy Status       |
+| ----------------------------------------------- | ------------------- |
+| Submitting the same receipt twice               | Strictly Prohibited |
+| Altering invoice values                         | Strictly Prohibited |
+| Claiming personal expenses as business expenses | Strictly Prohibited |
+| Using another employee's receipts               | Strictly Prohibited |
+| Splitting purchases to bypass approval limits   | Strictly Prohibited |
+
+Violations may result in reimbursement rejection, disciplinary proceedings, termination of employment, recovery of company funds, and legal action where appropriate.
+
+---
+
+# 9. Taxation, Record Retention, and Financial Documentation
+
+Employees should ensure that reimbursement claims comply with applicable taxation requirements and include invoices containing mandatory supplier information wherever required by law. The Finance Department is responsible for verifying tax compliance before processing payments; however, employees share responsibility for providing complete and accurate documentation.
+
+Original invoices, digital receipts, approval emails, travel itineraries, payment confirmations, and supporting documents should be retained until reimbursement has been successfully processed. During internal or statutory audits, employees may be asked to produce original documentation to verify historical transactions.
+
+Financial records maintained by the organization are retained according to statutory record retention requirements and internal governance policies. Employees should not destroy or intentionally modify financial documentation relating to ongoing projects, customer engagements, procurement activities, or reimbursement claims without authorization from the Finance Department.
+
+Electronic document management systems are used wherever practical to improve record accessibility while maintaining appropriate security controls. Employees handling financial records must comply with the information security requirements described within the IT Policy to ensure confidential financial information remains adequately protected.
+
+---
+
+### Standard Processing Timelines
+
+| Activity                  | Typical Processing Time |
+| ------------------------- | ----------------------- |
+| Expense Claim Review      | 2–3 Business Days       |
+| Manager Approval          | 1–2 Business Days       |
+| Finance Verification      | 2 Business Days         |
+| Payroll Reimbursement     | Next Payroll Cycle      |
+| Procurement Review        | 3–5 Business Days       |
+| Vendor Invoice Processing | 7–10 Business Days      |
+
+Processing timelines represent normal operational expectations and may vary during audit periods, financial year-end closing activities, public holidays, or exceptional business circumstances.
+
+---
+
+# 10. Policy Administration and Related Documents
+
+This Finance Policy should be read together with the Company's Employee Policy, Conduct Policy, IT Policy, and Remote Work Agreement. While this document establishes financial procedures and reimbursement rules, department-specific operational guidelines may introduce additional requirements provided they do not conflict with the principles described herein.
+
+The Finance & Accounts Department reviews this policy annually to ensure continued compliance with accounting standards, taxation regulations, organizational objectives, and operational best practices. Employees will be notified whenever significant revisions are introduced, and updated versions automatically replace previous editions from the effective date specified within the revised document.
+
+Questions relating to reimbursement eligibility, procurement approvals, payment processing, taxation, travel advances, or financial documentation should be directed to the Finance & Accounts Department before employees incur significant business expenses. Seeking clarification in advance reduces processing delays, improves financial accuracy, and helps ensure consistent application of company policies.
+
+Employees acknowledge that compliance with this policy forms part of their professional responsibilities. Failure to comply with financial procedures may result in delayed reimbursements, rejection of claims, disciplinary action, or other corrective measures depending upon the nature and severity of the violation.
+
+---
+
+## Related Documents
+
+• Employee Company Policy v2.1
+
+• Conduct Policy v2.0
+
+• IT Security Policy v3.2
+
+• Remote Work Agreement v2.1
+
+---
+
+## Document Approval
+
+Document Owner:
+Finance & Accounts Department
+
+Approved By:
+Chief Financial Officer
+
+Version:
+2.0
+
+Effective Date:
+1 January 2025
+
+Review Cycle:
+Annual
+
+Classification:
+Internal Use Only
+
+© NovaTech Solutions Pvt. Ltd. All rights reserved.

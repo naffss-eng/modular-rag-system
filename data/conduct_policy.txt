@@ -1,0 +1,385 @@
+NovaTech Solutions Pvt. Ltd.
+
+EMPLOYEE CONDUCT POLICY & CODE OF ETHICS
+
+Version: 2.0
+
+Effective Date: 1 January 2025
+
+Document Owner: Compliance & Human Resources Department
+
+Classification: Internal Use Only
+
+---
+
+# 1. Purpose and Scope
+
+NovaTech Solutions believes that professional success depends not only on technical excellence but also on integrity, accountability, and respectful behaviour. Every employee contributes to the organization's reputation through daily interactions with colleagues, customers, vendors, and the wider community. The purpose of this Conduct Policy is to establish clear expectations regarding professional conduct and to provide employees with practical guidance for handling ethical situations that may arise during their employment.
+
+This policy applies equally to permanent employees, probationary employees, contractual staff, interns, consultants working within company premises, and employees operating under approved remote work arrangements. Compliance with this policy is considered a fundamental condition of employment and is expected regardless of department, seniority, or geographical location.
+
+The principles described within this document should be interpreted together with the Company's Employee Policy, Finance Policy, IT Security Policy, and Remote Work Agreement. Certain behaviours may simultaneously violate more than one company policy. For example, misuse of confidential financial information may constitute both an ethical violation under this policy and a security violation under the IT Security Policy.
+
+Employees are encouraged to seek clarification whenever uncertainty exists regarding appropriate workplace behaviour. Asking questions before taking action is always preferable to making assumptions that could unintentionally violate organizational policies or damage professional relationships.
+
+---
+
+# 2. Professional Behaviour and Workplace Respect
+
+NovaTech Solutions is committed to maintaining a workplace where every individual is treated with dignity, fairness, and respect. Employees are expected to communicate professionally regardless of personal opinions, workload pressures, project deadlines, or organizational hierarchy. Healthy disagreement is encouraged because constructive debate often leads to better technical and business decisions; however, disagreements should remain focused on ideas rather than individuals.
+
+Employees should avoid behaviour that may reasonably be perceived as intimidating, humiliating, insulting, or discriminatory. Respectful communication includes active listening, acknowledging differing viewpoints, avoiding unnecessary interruptions during meetings, and providing constructive feedback supported by objective reasoning. Every employee shares responsibility for creating an environment where colleagues feel comfortable contributing ideas without fear of ridicule or retaliation.
+
+Professional behaviour extends beyond face-to-face communication. Emails, instant messaging platforms, video conferences, collaborative documents, and social media interactions connected with company business should all reflect the same standards of courtesy expected within the office environment. Employees should remember that written communication often lacks tone and should therefore strive for clarity, professionalism, and respect in every business interaction.
+
+Managers carry additional responsibility for establishing positive team cultures through consistent leadership, transparent decision-making, fair workload distribution, and respectful communication. Leadership behaviour strongly influences organizational culture, and managers are expected to demonstrate the professional standards described throughout this policy.
+
+---
+
+# 3. Workplace Scenario Examples
+
+The following examples illustrate how this policy should be interpreted in common workplace situations. These examples are intended for guidance and should not be considered exhaustive.
+
+### Scenario A – Respectful Technical Disagreement
+
+During a software design review, two engineers disagree regarding the most efficient implementation approach. One engineer believes that the proposed architecture introduces unnecessary complexity, while the other argues that additional abstraction improves long-term maintainability.
+
+**Expected Behaviour**
+
+Both employees should present technical evidence supporting their recommendations, allow each participant sufficient opportunity to explain their reasoning, and encourage constructive discussion focused on project outcomes. The reporting manager or technical lead may facilitate the discussion if consensus cannot be reached.
+
+**Unacceptable Behaviour**
+
+Personal criticism, sarcastic remarks, dismissing another employee's opinion without explanation, or questioning a colleague's competence during the discussion would violate the principles of respectful workplace communication.
+
+---
+
+### Scenario B – Public Criticism
+
+An employee repeatedly criticizes a teammate during project meetings by making comments such as "You always slow the team down" or "You clearly don't understand this technology."
+
+**Expected Behaviour**
+
+Performance concerns should be discussed privately with the individual whenever practical or raised constructively through the reporting manager using objective examples. Feedback should focus on behaviour or technical issues rather than personal characteristics.
+
+**Potential Consequences**
+
+Repeated public humiliation or intentionally hostile communication may result in coaching, formal counselling, written warnings, or disciplinary proceedings depending on severity and previous incidents.
+
+---
+
+### Scenario C – Remote Meeting Etiquette
+
+A remote employee joins important customer meetings while driving, frequently disables their camera without explanation, ignores direct questions, and regularly leaves meetings before scheduled completion.
+
+**Expected Behaviour**
+
+Employees participating remotely should join meetings from a professional environment whenever possible, remain attentive throughout discussions, respond to questions within reasonable timeframes, and communicate proactively if unexpected circumstances require temporary absence.
+
+Repeated failure to participate professionally during official meetings may affect both performance evaluations and continued eligibility for flexible work arrangements.
+
+---
+
+# 4. Diversity, Inclusion, and Equal Opportunity
+
+NovaTech Solutions values diversity because diverse perspectives strengthen innovation, improve problem-solving, and create better outcomes for both employees and customers. Employment decisions relating to recruitment, promotion, compensation, learning opportunities, and performance evaluation are based upon merit, capability, demonstrated performance, and organizational requirements rather than personal characteristics unrelated to job performance.
+
+Employees should avoid comments, jokes, stereotypes, or behaviour that could reasonably offend colleagues based on race, gender, religion, nationality, disability, age, sexual orientation, marital status, or any other protected characteristic. Behaviour that may appear harmless to one individual can have a significant negative impact on another, and employees are encouraged to consider how their actions may be perceived by others.
+
+NovaTech encourages employees to raise concerns whenever they witness behaviour inconsistent with these principles. Early reporting often allows issues to be resolved through constructive discussion before they escalate into more serious workplace conflicts. Reports made honestly and in good faith are welcomed and treated respectfully regardless of the reporting employee's position within the organization.
+---
+
+# 5. Conflicts of Interest and Ethical Decision-Making
+
+Employees are expected to perform their professional responsibilities solely in the best interests of NovaTech Solutions and its customers. Personal relationships, outside employment, financial investments, or external commitments should never influence business decisions or create situations where personal interests conflict with organizational responsibilities. Even the appearance of a conflict of interest may damage trust and should therefore be disclosed promptly.
+
+A conflict of interest may arise when an employee participates in recruitment involving a close relative, recommends a vendor in which they have a financial interest, accepts gifts intended to influence purchasing decisions, or performs outside work that interferes with company responsibilities. Employees should immediately disclose such situations to their reporting manager or the Compliance Office before participating in related decisions.
+
+Outside employment is permitted only when it does not create a competitive conflict, interfere with working hours, compromise confidential information, or negatively affect employee performance. Employees should obtain written approval before accepting consulting assignments, advisory roles, or secondary employment that could reasonably be perceived as conflicting with NovaTech's business interests.
+
+Employees responsible for procurement, vendor selection, financial approvals, customer negotiations, or recruitment should exercise particular care in avoiding situations where personal relationships may influence professional judgment. Transparency is considered the most effective method of preventing ethical concerns.
+
+---
+
+### Examples of Potential Conflicts of Interest
+
+| Situation                                              | Disclosure Required | Policy Status                    |
+| ------------------------------------------------------ | ------------------- | -------------------------------- |
+| Hiring a close family member                           | Yes                 | Allowed after independent review |
+| Owning shares in a competing company                   | Yes                 | Subject to Compliance review     |
+| Weekend freelance work unrelated to company business   | Yes                 | Normally permitted               |
+| Working simultaneously for a direct competitor         | Yes                 | Generally prohibited             |
+| Participating in vendor selection involving a relative | Yes                 | Employee must recuse themselves  |
+
+Employees uncertain whether a situation constitutes a conflict should seek advice from the Compliance Department before proceeding.
+
+---
+
+# 6. Gifts, Hospitality, and Business Courtesies
+
+NovaTech understands that modest business courtesies occasionally form part of professional relationships. However, gifts, entertainment, hospitality, or personal favors should never influence business decisions or create an expectation of preferential treatment.
+
+Employees may accept occasional promotional items or modest refreshments offered during legitimate business meetings, provided that acceptance would not reasonably influence professional judgment or create an appearance of impropriety. Expensive gifts, luxury items, cash, gift cards, or personal favors should always be politely declined.
+
+Any individual gift or hospitality exceeding **₹5,000** must be declared to the Compliance Department within **five working days**, regardless of whether it is accepted or declined. The Compliance Department may determine that the gift should be returned, donated, shared among employees, or retained by the company depending on the circumstances.
+
+Employees should never request gifts from vendors, customers, contractors, or business partners. Likewise, employees should avoid providing gifts that could reasonably be interpreted as attempts to influence procurement decisions, contract negotiations, recruitment outcomes, regulatory approvals, or customer purchasing decisions.
+
+---
+
+### Acceptable vs Unacceptable Business Courtesies
+
+| Example                                | Acceptable? | Notes                         |
+| -------------------------------------- | ----------- | ----------------------------- |
+| Company-branded notebook               | ✔ Yes       | Promotional value only        |
+| Business lunch during customer meeting | ✔ Yes       | Reasonable business purpose   |
+| Festival gift hamper worth ₹3,000      | ✔ Usually   | Report if uncertain           |
+| Luxury smartwatch from vendor          | ✘ No        | Decline and report            |
+| Cash gift                              | ✘ Never     | Strictly prohibited           |
+| Gift voucher worth ₹15,000             | ✘ No        | Must be declined and reported |
+
+Repeated acceptance of gifts from the same vendor, even when individually modest, may also require disclosure if the cumulative value could reasonably influence impartial decision-making.
+
+---
+
+# 7. Reporting Misconduct and Whistleblower Protection
+
+NovaTech encourages employees to report suspected violations of company policy, unethical conduct, fraud, harassment, discrimination, financial misconduct, security concerns, or other activities that may negatively affect employees, customers, or the organization. Early reporting allows concerns to be investigated promptly and helps prevent minor issues from developing into more serious organizational risks.
+
+Employees should ordinarily report concerns through their reporting manager whenever appropriate. Where the concern involves the reporting manager, employees may instead contact Human Resources, the Compliance Department, or use the confidential Ethics Reporting Portal. Reports may also be submitted anonymously where permitted by applicable law.
+
+Every report received by the organization is reviewed objectively and confidentially to the greatest extent reasonably possible. Information is shared only with individuals directly involved in assessing or investigating the reported concern.
+
+NovaTech strictly prohibits retaliation against employees who raise concerns honestly and in good faith. Retaliation may include dismissal, demotion, intimidation, exclusion from projects, reduction of responsibilities, or any action intended to discourage future reporting. Employees experiencing retaliation should immediately notify the Compliance Department.
+
+---
+
+### Ethics Reporting Workflow
+
+Employee identifies concern
+
+↓
+
+Employee reports concern through:
+
+• Reporting Manager
+
+OR
+
+• Human Resources
+
+OR
+
+• Compliance Department
+
+OR
+
+• Ethics Reporting Portal
+
+↓
+
+Initial Review
+
+↓
+
+Investigation Assignment
+
+↓
+
+Evidence Collection
+
+↓
+
+Decision & Corrective Action
+
+↓
+
+Case Closure
+
+---
+
+### Frequently Reported Concerns
+
+✓ Workplace harassment
+
+✓ Financial fraud
+
+✓ Expense claim manipulation
+
+✓ Vendor bribery
+
+✓ Confidential information leakage
+
+✓ Discrimination
+
+✓ Abuse of authority
+
+✓ Policy violations
+
+Every concern is assessed individually based on available evidence rather than assumptions or organizational hierarchy.
+
+---
+
+# 8. Investigation Process
+
+When a formal complaint is received, the Compliance Department performs an initial assessment to determine whether sufficient information exists to begin an investigation. If additional information is required, investigators may request clarification from the reporting employee while preserving confidentiality wherever practical.
+
+Investigations are conducted fairly, impartially, and without predetermined conclusions. Individuals involved in an investigation are expected to cooperate honestly by providing requested documents, participating in interviews, and preserving relevant evidence. Intentionally providing false information or interfering with an investigation constitutes a separate policy violation.
+
+Depending upon the nature of the allegation, investigators may review emails, system access records, financial documentation, meeting records, witness statements, security logs, or other business records consistent with applicable laws and organizational policies.
+
+At the conclusion of the investigation, findings are reviewed by appropriate management representatives before corrective actions are determined. Corrective measures are intended not only to address individual misconduct but also to identify opportunities for improving organizational processes and preventing similar incidents in the future.
+---
+
+# 9. Disciplinary Actions and Corrective Measures
+
+NovaTech Solutions believes that disciplinary action should always be fair, consistent, and proportional to the nature of the policy violation. The primary objective of corrective action is to encourage improved behaviour, protect employees and organizational interests, and maintain a professional working environment. Not every policy violation automatically results in severe disciplinary action. Whenever appropriate, managers are encouraged to resolve minor issues through coaching, constructive feedback, and additional training before formal disciplinary measures become necessary.
+
+Certain forms of misconduct, however, are considered sufficiently serious that immediate formal investigation or disciplinary action may be appropriate even for a first occurrence. These include fraud, workplace violence, theft, intentional disclosure of confidential information, deliberate falsification of company records, bribery, retaliation against whistleblowers, and serious harassment. The organization reserves the right to determine appropriate disciplinary measures after reviewing all relevant evidence and considering the circumstances of each individual case.
+
+Employees should cooperate fully throughout disciplinary proceedings by attending scheduled meetings, responding honestly to questions, and providing requested documentation. Failure to cooperate with an investigation may itself constitute a separate policy violation. Employees may request clarification regarding the disciplinary process from Human Resources at any stage.
+
+The company is committed to applying disciplinary procedures consistently across all departments. Decisions are based upon objective evidence, previous disciplinary history, business impact, and applicable employment laws rather than an employee's position or length of service. Similar violations should receive similar treatment unless substantial differences in circumstances justify alternative action.
+
+---
+
+### Standard Corrective Action Framework
+
+| Type of Misconduct                | Typical Initial Response | Possible Escalation          |
+| --------------------------------- | ------------------------ | ---------------------------- |
+| Minor professionalism issue       | Coaching Discussion      | Written Warning              |
+| Repeated attendance misconduct    | Written Warning          | Performance Improvement Plan |
+| Repeated disrespectful behaviour  | Formal Warning           | Suspension                   |
+| Harassment or discrimination      | Formal Investigation     | Termination                  |
+| Financial fraud                   | Immediate Investigation  | Termination & Legal Action   |
+| Confidential data disclosure      | Security Investigation   | Termination                  |
+| Physical violence or threats      | Immediate Suspension     | Termination                  |
+| Retaliation against whistleblower | Formal Investigation     | Termination                  |
+
+The above framework represents general organizational guidance. Management may accelerate disciplinary action depending upon the seriousness of the incident and associated organizational risk.
+
+---
+
+# 10. Ethical Case Studies
+
+The following examples demonstrate how employees should apply organizational values when making professional decisions. They are intended to support ethical judgement rather than replace formal company policies.
+
+### Case Study 1 – Confidential Customer Information
+
+A software engineer receives a request from a former colleague now employed by another organization asking for sample customer data to assist with testing a new application. The engineer knows that sharing the information would save considerable time and believes the request is harmless because the colleague previously worked on the same project.
+
+**Correct Response**
+
+The engineer should decline the request immediately and explain that confidential customer information cannot be shared outside authorized business purposes. If uncertain, the employee should consult the Information Technology Department or Compliance Team before taking any action.
+
+**Why**
+
+Customer information remains confidential regardless of personal relationships. Unauthorized disclosure violates both this Conduct Policy and the IT Security Policy.
+
+---
+
+### Case Study 2 – Expense Reimbursement
+
+An employee accidentally loses a taxi receipt after completing an approved client visit. A colleague suggests submitting a receipt from an earlier business trip because "Finance never checks every detail."
+
+**Correct Response**
+
+The employee should report the missing receipt honestly to the Finance Department and explain the circumstances rather than submitting inaccurate documentation.
+
+**Why**
+
+Submitting false documentation constitutes financial misconduct even if the original expense was legitimate.
+
+---
+
+### Case Study 3 – Recruitment Process
+
+A department manager discovers that a close relative has applied for an open position within the manager's team. The relative is highly qualified, and the manager believes they would be an excellent addition to the department.
+
+**Correct Response**
+
+The manager should disclose the relationship immediately and remove themselves from the recruitment decision. Another manager or independent interview panel should conduct the evaluation.
+
+**Why**
+
+Transparency protects both the employee and the organization from allegations of favouritism.
+
+---
+
+# 11. Frequently Asked Questions
+
+### Q. May I criticize a colleague's technical solution during a meeting?
+
+Yes. Constructive technical discussion is encouraged provided comments remain respectful, objective, and focused on solving business problems rather than criticizing individuals.
+
+---
+
+### Q. Can I accept a customer invitation for dinner?
+
+Reasonable business hospitality may be acceptable where it supports legitimate business relationships. Employees should avoid situations that could influence, or appear to influence, professional judgement.
+
+---
+
+### Q. What if I accidentally violate a company policy?
+
+Employees are encouraged to report mistakes honestly and immediately. Prompt reporting often enables issues to be resolved more effectively and demonstrates professional integrity.
+
+---
+
+### Q. Can anonymous complaints be submitted?
+
+Yes. Where permitted by applicable law, concerns may be submitted anonymously through the Ethics Reporting Portal. Anonymous reports are evaluated using the same objective standards as identified reports.
+
+---
+
+### Q. Who determines disciplinary action?
+
+Disciplinary decisions are normally made jointly by Human Resources, Compliance, and relevant management after reviewing investigation findings and available evidence.
+
+---
+
+# 12. Policy Administration and Employee Responsibilities
+
+Every employee is responsible for reading, understanding, and complying with this Conduct Policy. Employees should participate in mandatory ethics training, complete required compliance certifications, cooperate with organizational investigations, and immediately report concerns that may affect workplace integrity or organizational reputation.
+
+Managers have additional responsibilities to model ethical leadership, respond appropriately to employee concerns, encourage open communication, and ensure consistent policy application across their teams. Ethical leadership should be demonstrated through everyday actions rather than only during formal compliance activities.
+
+The Compliance Department is responsible for maintaining this policy, coordinating investigations, monitoring organizational compliance trends, recommending policy improvements, and supporting managers during complex ethical situations. Human Resources works closely with Compliance to ensure disciplinary procedures remain fair, legally compliant, and consistent throughout the organization.
+
+NovaTech Solutions reviews this policy annually or whenever significant legal, regulatory, or organizational changes occur. Employees will be informed of material revisions through official company communication channels and may be required to complete updated compliance acknowledgements following major revisions.
+
+---
+
+## Related Documents
+
+• Employee Company Policy v2.1
+
+• Finance Policy v2.0
+
+• IT Security Policy v3.2
+
+• Remote Work Agreement v2.1
+
+---
+
+## Document Approval
+
+Document Owner:
+Compliance & Human Resources Department
+
+Approved By:
+Chief Compliance Officer
+
+Version:
+2.0
+
+Effective Date:
+1 January 2025
+
+Review Cycle:
+Annual
+
+Classification:
+Internal Use Only
+
+© NovaTech Solutions Pvt. Ltd. All rights reserved.

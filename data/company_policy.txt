@@ -1,0 +1,187 @@
+NovaTech Solutions Pvt. Ltd.
+Employee Company Policy
+Version: 2.1
+Effective Date: January 1, 2025
+Document Owner: Human Resources Department
+Classification: Internal Use Only
+
+--------------------------------------------------------------------
+
+1. INTRODUCTION
+
+NovaTech Solutions Pvt. Ltd. believes that a successful organization is built upon mutual trust, professional excellence, accountability, and respect for every individual. This Company Policy has been prepared to provide employees with a comprehensive understanding of the organization's operational expectations, workplace standards, employee benefits, and general responsibilities. Every employee, regardless of designation, department, or employment category, is expected to understand and comply with the provisions outlined in this document throughout their employment with the organization.
+
+The policies described in this handbook apply to all permanent, probationary, contractual, and internship employees unless a separate written agreement explicitly states otherwise. The organization recognizes that different business units may occasionally require department-specific procedures; however, such procedures must always remain consistent with the broader principles established within this policy. Any departmental guideline that conflicts with this document requires formal approval from the Human Resources Department and executive management before implementation.
+
+This handbook should not be interpreted as an employment contract. Instead, it serves as an official reference document explaining organizational practices, employee expectations, and administrative procedures. Employees are encouraged to consult Human Resources whenever clarification is required rather than relying upon assumptions or informal guidance from colleagues. Updated versions of this policy supersede all previous editions and become effective immediately upon publication.
+
+Several topics introduced within this document are explained in greater detail in accompanying organizational policies. For example, detailed technical security controls are described within the IT Security Policy, financial reimbursement procedures are governed by the Finance Policy, ethical workplace expectations are expanded within the Conduct Policy, and remote work arrangements are further explained in the Remote Work Agreement. Employees are expected to review all applicable policies relevant to their responsibilities.
+
+--------------------------------------------------------------------
+
+2. COMPANY VALUES AND PROFESSIONAL CULTURE
+
+NovaTech Solutions strives to foster a workplace where innovation, collaboration, continuous learning, and integrity form the foundation of everyday business operations. Every employee contributes not only through technical expertise but also through professionalism, teamwork, and ethical decision-making. The organization believes that maintaining a respectful workplace encourages creativity, improves productivity, and strengthens long-term relationships with customers and business partners.
+
+Employees are expected to demonstrate honesty in all business activities, including internal reporting, customer communication, project delivery, financial transactions, and interactions with external stakeholders. Information provided to colleagues, managers, customers, or auditors should always be accurate, complete, and presented in good faith. Deliberate misrepresentation of information, concealment of errors, or falsification of company records is considered a serious policy violation and may result in disciplinary action.
+
+Professional behaviour extends beyond technical competence. Employees should actively contribute to creating an inclusive environment where every individual feels respected regardless of age, gender, ethnicity, religion, disability, nationality, or personal background. Constructive disagreement is welcomed during technical discussions, provided that communication remains courteous and focused on solving business problems rather than criticizing individuals.
+
+The company encourages employees to pursue continuous professional development through internal learning programs, technical certifications, mentoring initiatives, and participation in industry conferences whenever approved by management. Managers are expected to support reasonable learning opportunities that align with both organizational objectives and individual career growth. Employees who invest in expanding their knowledge contribute directly to the company's long-term competitiveness and innovation culture.
+
+NovaTech recognizes that organizational success depends on trust. Every employee therefore shares responsibility for protecting company assets, maintaining confidentiality, complying with legal obligations, and representing the organization professionally both inside and outside the workplace. Actions performed outside normal working hours that significantly affect the company's reputation may also be reviewed where appropriate under the Conduct Policy.
+
+--------------------------------------------------------------------
+
+3. WORKING HOURS, ATTENDANCE, AND OFFICE OPERATIONS
+
+The standard business schedule for NovaTech Solutions operates from **9:30 AM to 6:30 PM**, Monday through Friday, with one hour allocated for lunch and reasonable short refreshment breaks during the working day. While the organization supports limited flexibility in arrival and departure times for operational convenience, employees are expected to remain available during the designated **core collaboration hours of 10:00 AM to 4:00 PM**. These hours are reserved for project meetings, customer discussions, code reviews, knowledge-sharing sessions, and other collaborative activities requiring team participation.
+
+Employees should report to work punctually and maintain consistent attendance throughout the year. Attendance is recorded through the company's centralized attendance management system, and every employee is responsible for ensuring that their daily attendance is accurately captured. Failure to record attendance or repeated delays without reasonable justification may require discussion with the reporting manager and Human Resources. Occasional delays caused by emergencies should be communicated as early as possible to minimize disruption to ongoing work.
+
+The organization understands that unforeseen personal circumstances occasionally affect attendance. Employees encountering transportation disruptions, family emergencies, medical appointments, or unexpected situations should promptly notify both their reporting manager and relevant project stakeholders whenever practical. Open communication enables teams to adjust work priorities while maintaining customer commitments and project schedules. Managers are encouraged to exercise reasonable flexibility when genuine emergencies occur while ensuring that repeated attendance issues are addressed fairly and consistently.
+
+Employees working under approved hybrid or remote arrangements remain subject to the same attendance expectations as office-based employees. Remote employees must remain reachable through official communication platforms, respond to business communications within reasonable timeframes during working hours, and participate in scheduled meetings unless approved leave has been granted. Simply logging into company systems does not constitute satisfactory attendance if employees remain unavailable for assigned responsibilities.
+
+NovaTech's offices remain operational on officially designated business days except during declared public holidays, emergency closures, or situations affecting employee safety. In circumstances involving severe weather, public emergencies, or infrastructure disruptions, management may authorize temporary work-from-home arrangements or office closures. Such decisions will be communicated through official company communication channels as early as reasonably possible.
+
+Employees are encouraged to use office facilities responsibly and professionally. Meeting rooms should be reserved using the official scheduling system, shared workspaces should remain clean and organized, and company equipment should be handled carefully to ensure availability for all employees. Maintaining an orderly workplace contributes significantly to employee productivity, workplace safety, and overall organizational efficiency.
+--------------------------------------------------------------------
+
+4. LEAVE POLICY
+
+NovaTech Solutions recognizes that maintaining a healthy balance between professional responsibilities and personal well-being contributes significantly to employee productivity, engagement, and long-term career satisfaction. The organization therefore provides a structured leave program designed to accommodate planned vacations, medical situations, family responsibilities, and unforeseen personal emergencies while ensuring that business operations continue efficiently.
+
+Every full-time employee is entitled to **12 days of Casual Leave**, **10 days of Sick Leave**, and **18 days of Earned Leave** during each calendar year. Casual Leave is intended for personal commitments, family events, short-term emergencies, or situations requiring employees to be away from work for a limited period. Sick Leave should be utilized exclusively for illness, medical treatment, or recovery, while Earned Leave is designed for extended vacations, planned travel, or longer personal commitments. Employees serving probation may use leave according to the entitlement schedule communicated during onboarding.
+
+Employees are encouraged to submit leave requests through the Human Resources Management System at least **three working days** before the proposed leave date whenever circumstances allow. Managers review leave requests after considering project schedules, customer commitments, team availability, and business continuity requirements. Although the company makes every reasonable effort to accommodate employee preferences, approval cannot always be guaranteed during periods involving major client deliveries, production releases, or critical operational activities.
+
+Emergency situations occasionally prevent employees from submitting advance leave requests. In such cases, employees should notify their reporting manager as soon as reasonably possible using official communication channels. Where direct communication is not immediately possible, a family member or designated emergency contact may inform the organization on the employee's behalf. Managers are expected to exercise reasonable judgment while balancing compassion for individual circumstances with operational responsibilities.
+
+Unused **Earned Leave** may be carried forward into the following calendar year subject to Human Resources guidelines and applicable statutory requirements. However, **Casual Leave and Sick Leave expire at the end of each calendar year** and cannot be converted into monetary compensation unless specifically required by applicable employment legislation. Employees are encouraged to utilize their leave responsibly to support both personal well-being and sustainable workplace productivity.
+
+Leave without pay may be considered under exceptional circumstances when an employee has exhausted all available paid leave balances. Such requests require approval from both the reporting manager and Human Resources after considering operational impact, project responsibilities, and the reason for the request. Extended periods of leave may require formal documentation depending on the nature of the absence.
+
+Employees participating in approved remote work arrangements remain fully subject to the organization's leave procedures. Working remotely should never be considered a substitute for approved leave when an employee is unable to perform assigned responsibilities due to illness or personal circumstances. Additional guidance regarding remote work responsibilities is available within the Remote Work Agreement.
+
+--------------------------------------------------------------------
+
+5. EMPLOYEE BENEFITS, WELLNESS, AND PROFESSIONAL DEVELOPMENT
+
+NovaTech Solutions believes that employee well-being extends beyond salary and financial compensation. The organization therefore offers a comprehensive range of benefits intended to support employees throughout different stages of their professional and personal lives. These benefits are periodically reviewed to remain competitive within the technology industry and may evolve according to business requirements, statutory regulations, and employee feedback.
+
+Eligible employees receive comprehensive group health insurance covering hospitalization expenses for themselves, their legally recognized spouse, and up to **two dependent children**. Coverage includes cashless hospitalization at network hospitals, emergency medical treatment, and selected pre- and post-hospitalization expenses in accordance with the insurance provider's policy. Employees are encouraged to familiarize themselves with the insurance handbook provided separately, as specific coverage limits and exclusions are determined by the insurance provider rather than NovaTech directly.
+
+The organization also promotes preventive healthcare through annual medical examinations, wellness awareness campaigns, vaccination drives, and confidential mental health counselling services. Participation in these programs is voluntary but strongly encouraged. Managers should actively support employees seeking assistance related to stress management, mental well-being, or work-life balance whenever practical and appropriate.
+
+Learning and professional growth form an essential part of NovaTech's organizational culture. Employees are encouraged to participate in internal technical workshops, leadership development programs, knowledge-sharing sessions, certification initiatives, and approved external conferences whenever such opportunities align with organizational objectives. Employees requesting reimbursement for approved training programs should follow the procedures described within the Finance Policy.
+
+Managers are responsible for supporting employee development through regular coaching conversations, constructive feedback, and identification of meaningful learning opportunities. Employees are likewise expected to demonstrate initiative by pursuing continuous improvement, remaining informed about emerging technologies relevant to their role, and actively contributing to organizational knowledge-sharing initiatives. Continuous learning benefits both individual career progression and the company's long-term competitiveness.
+
+Certain employee benefits, including travel reimbursement, internet reimbursement, relocation assistance, and business expense claims, are administered separately through the Finance Policy. Employees should consult the Finance Policy before assuming that a particular expense qualifies for reimbursement, as eligibility criteria, approval requirements, and reimbursement limits are governed by financial procedures rather than this document.
+
+--------------------------------------------------------------------
+
+6. PERFORMANCE MANAGEMENT AND CAREER DEVELOPMENT
+
+NovaTech Solutions maintains a structured performance management framework designed to encourage continuous improvement, recognize achievement, and support meaningful career development. Performance evaluation is intended to be a collaborative process rather than a single annual event. Employees and managers are encouraged to engage in ongoing discussions regarding objectives, progress, challenges, and professional aspirations throughout the year.
+
+Formal performance evaluations are conducted **twice each calendar year**, consisting of a mid-year review and a comprehensive annual review. During these evaluation cycles, managers assess employees across several dimensions, including technical competence, quality of work, collaboration, communication, innovation, customer satisfaction, reliability, adherence to company policies, and contribution to organizational objectives. Performance discussions should focus on measurable outcomes supported by documented examples whenever possible.
+
+Employees are encouraged to prepare for performance reviews by maintaining records of significant accomplishments, completed projects, certifications earned, customer appreciation, mentoring activities, and process improvements introduced during the review period. Self-assessments play an important role in ensuring balanced and productive performance discussions and allow employees to highlight achievements that may not always be visible through routine project reporting.
+
+Constructive feedback is considered an essential component of professional development. Managers should provide timely recognition for exceptional performance while also addressing performance concerns through coaching, mentoring, and clearly defined improvement plans whenever necessary. Performance Improvement Plans may be introduced where sustained performance challenges exist, with measurable objectives established jointly between the employee and manager.
+
+Career advancement opportunities within NovaTech are based upon organizational requirements, demonstrated capability, consistent performance, leadership potential, and alignment with company values. Completion of a successful performance review does not automatically guarantee promotion or salary adjustment, although review outcomes contribute significantly to such decisions. Employees seeking career progression are encouraged to discuss long-term development goals with their managers during regular career planning conversations.
+
+The organization values transparency throughout the performance management process. Employees who believe their evaluation does not accurately reflect their contributions may request a review through Human Resources following the established appeal procedure. Such reviews are conducted objectively to ensure fairness, consistency, and compliance with organizational performance standards.
+--------------------------------------------------------------------
+
+7. WORKPLACE CONDUCT, COMMUNICATION, AND PROFESSIONAL RESPONSIBILITIES
+
+NovaTech Solutions is committed to maintaining a workplace where professionalism, mutual respect, accountability, and collaboration form the foundation of every employee interaction. Every employee, regardless of role or seniority, contributes to the organizational culture through daily actions, communication practices, and professional conduct. Employees are therefore expected to conduct themselves in a manner that reflects positively upon both the organization and their colleagues.
+
+Professional communication should always remain respectful, constructive, and focused on resolving issues rather than assigning blame. Employees should actively listen to colleagues, communicate clearly, and maintain courtesy during meetings, email correspondence, instant messaging, customer interactions, and project discussions. Differences of opinion are considered a healthy part of innovation and problem solving; however, disagreements should always be expressed respectfully and supported by objective reasoning rather than personal criticism.
+
+The organization maintains zero tolerance for harassment, discrimination, intimidation, retaliation, bullying, or any behaviour that creates a hostile work environment. Such behaviour may involve verbal remarks, written communication, inappropriate gestures, exclusionary practices, or misuse of digital communication platforms. Every employee shares responsibility for maintaining an inclusive workplace where individuals from different backgrounds feel respected and supported.
+
+Employees are expected to protect confidential company information, customer data, intellectual property, and proprietary business knowledge obtained during their employment. Confidential information should only be shared with authorized individuals who require access for legitimate business purposes. Employees should exercise caution when discussing company matters in public places, during professional networking events, or through personal social media platforms.
+
+Business casual attire is expected during normal office operations unless department-specific requirements or client engagements require more formal dress. Employees representing NovaTech during customer meetings, conferences, recruitment events, or public presentations should maintain a professional appearance consistent with the organization's reputation. Remote employees participating in official virtual meetings should similarly maintain professional standards appropriate for customer-facing or management interactions.
+
+The principles outlined in this section provide a general framework for expected workplace behaviour. Detailed guidance regarding conflicts of interest, disciplinary actions, ethical reporting, anti-bribery requirements, whistleblower protections, and workplace investigations is provided within the Conduct Policy. Employees should familiarize themselves with both documents to fully understand their professional obligations.
+
+--------------------------------------------------------------------
+
+8. REMOTE WORK PRINCIPLES AND FLEXIBLE WORK ARRANGEMENTS
+
+NovaTech recognizes that flexible work arrangements can improve employee satisfaction, business continuity, and operational efficiency when implemented responsibly. The company therefore supports hybrid work for eligible positions whenever business requirements permit. Employees should understand that remote work represents a business privilege rather than an automatic entitlement, and continued eligibility depends upon maintaining satisfactory performance, communication, and collaboration.
+
+Under the standard company policy, eligible employees may work remotely for **up to three days per week**, subject to reporting manager approval and operational requirements. Managers are responsible for balancing employee flexibility with customer commitments, project deadlines, onboarding activities, and collaborative work requiring physical office presence. Certain departments or customer projects may require additional in-office attendance depending upon contractual obligations.
+
+Employees working remotely remain responsible for maintaining productivity equivalent to office-based work. They are expected to remain reachable through official communication platforms, attend scheduled meetings, participate actively during discussions, respond to business communications within reasonable timeframes, and remain available during the organization's established **core collaboration hours of 10:00 AM to 4:00 PM**.
+
+The company expects employees to maintain a safe, professional, and distraction-free workspace when working remotely. Company-issued devices should be used whenever possible, and confidential information must not be exposed to unauthorized individuals. Employees should avoid accessing company resources through unsecured public networks unless protected by approved security measures described within the IT Policy.
+
+This document establishes only the general principles governing hybrid work. Employees approved for fully remote positions or special flexible work arrangements are additionally governed by the **Remote Work Agreement**, which provides detailed requirements regarding equipment responsibilities, internet reimbursement, home office standards, collaboration expectations, information security obligations, and periodic workplace reviews.
+
+--------------------------------------------------------------------
+
+9. INFORMATION SECURITY AWARENESS
+
+Information security is a shared organizational responsibility extending beyond the Information Technology department. Every employee plays an important role in protecting customer information, confidential business records, financial information, intellectual property, and operational systems against unauthorized access, accidental disclosure, or malicious activity. Security awareness should therefore be integrated into everyday business practices rather than treated as a separate technical responsibility.
+
+Employees must exercise reasonable care when handling confidential documents, customer information, and internal communications. Printed materials containing sensitive information should not be left unattended in shared workspaces, while electronic documents should only be stored using approved company platforms. Portable storage devices should not be used without appropriate authorization from the Information Technology department.
+
+Password sharing is **strictly prohibited** under all circumstances. Employees should never disclose authentication credentials to colleagues, managers, customers, vendors, or third parties regardless of urgency or convenience. Similarly, employees should immediately report suspected phishing emails, unusual account activity, unauthorized system access, or potential security incidents through established reporting channels.
+
+Only software approved by the Information Technology department should be installed on company-owned devices. Employees should avoid downloading unauthorized applications, disabling security controls, or modifying system configurations without approval. Such actions may expose organizational systems to unnecessary cybersecurity risks and violate both company policy and the detailed requirements contained within the IT Policy.
+
+Although this document introduces the organization's general security expectations, employees should consult the IT Policy for detailed technical standards relating to password complexity, multi-factor authentication, encryption requirements, virtual private network (VPN) usage, device management, software approval procedures, and acceptable use of company technology resources.
+
+--------------------------------------------------------------------
+
+10. POLICY ADMINISTRATION, COMPLIANCE, AND DOCUMENT GOVERNANCE
+
+Compliance with organizational policies is an essential condition of employment at NovaTech Solutions. Employees are expected to read, understand, and comply with all applicable company policies relevant to their responsibilities. Ignorance of published policies does not exempt employees from accountability where reasonable opportunities have been provided to review organizational requirements.
+
+Managers share responsibility for communicating policy expectations, answering routine questions, encouraging ethical decision-making, and ensuring consistent policy application across their teams. Human Resources serves as the primary owner of this document and is responsible for maintaining policy accuracy, coordinating periodic reviews, communicating updates, and ensuring compliance with applicable employment legislation and organizational objectives.
+
+Policy violations are evaluated according to their nature, frequency, intent, business impact, and associated risks. Depending upon circumstances, corrective actions may include coaching discussions, formal warnings, mandatory training, temporary suspension of privileges, disciplinary proceedings, or termination of employment. The organization is committed to applying disciplinary procedures fairly, consistently, and objectively while respecting applicable legal requirements.
+
+Employees who become aware of potential policy violations, unethical conduct, fraud, security concerns, or workplace safety issues are encouraged to report such matters promptly through appropriate reporting channels. Reports made honestly and in good faith will be handled confidentially to the extent reasonably possible. NovaTech strictly prohibits retaliation against employees who raise genuine concerns regarding policy compliance or organizational integrity.
+
+Human Resources reviews this policy periodically to ensure continued relevance as business operations, technology, regulatory requirements, and organizational priorities evolve. Employees will be notified whenever material revisions are introduced, and updated versions become effective on the date specified within the revised document. Printed or locally stored copies should not be relied upon indefinitely, as the official version maintained within the organization's document repository always supersedes previous editions.
+
+--------------------------------------------------------------------
+
+RELATED DOCUMENTS
+
+• Finance Policy v2.0
+• Conduct Policy v2.0
+• IT Security Policy v3.2
+• Remote Work Agreement v2.1
+
+--------------------------------------------------------------------
+
+DOCUMENT APPROVAL
+
+Document Owner:
+Human Resources Department
+
+Approved By:
+Chief Human Resources Officer
+
+Version:
+2.1
+
+Effective Date:
+1 January 2025
+
+Review Cycle:
+Annual
+
+Classification:
+Internal Use Only
+
+© NovaTech Solutions Pvt. Ltd. All rights reserved.
